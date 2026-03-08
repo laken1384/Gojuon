@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="五十音學習網站 - 優雅的日式學習體驗">
+    <title>五十音學習 | 日式風</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+    <div class="sakura-container" id="sakura-container"></div>
+
+    <div class="app-container">
+        <header>
+            <h1>五十音學習</h1>
+            <div class="controls">
+                <button id="btn-hiragana" class="btn-toggle active" aria-label="切換至平假名">平假名 (ひらがな)</button>
+                <button id="btn-katakana" class="btn-toggle" aria-label="切換至片假名">片假名 (カタカナ)</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="gojuon-grid" id="gojuon-grid">
+                <!-- Javascript will inject the character boxes here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
